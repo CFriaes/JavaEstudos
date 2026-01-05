@@ -1,0 +1,4 @@
+Quando nós criamos uma classe genérica significa que ela poderá receber itens de qualquer tipo <T>.
+Mas as classes que irão integrar, não. No exemplo da classe presente, podemos observar que a classe bolsa
+genérica recebe valores de qualquer tipo, mas a classe EquipamentosGenéricos não. Ela - equipamentosGenéricos -
+só pode receber valores do tipo String.
